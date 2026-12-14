@@ -1,33 +1,42 @@
-# I'm Sorry Mishtiiii ❤️
+# I'm Sorry Mishtiiii ❤️ — Photo Journal
 
-Mobile-first apology website with a dynamic photo carousel and all nine uploaded photos.
+A mobile-first scrapbook-style apology website. This version uses a responsive photo journal instead of a carousel.
 
-Features:
-- Automatic slideshow (4.2 seconds per photo)
-- Swipe left/right on mobile
-- Previous/next arrows and navigation dots
-- View all photos in a responsive grid
-- Tap a photo for full-screen lightbox
-- Keyboard navigation in lightbox
-- Personal Hinglish messages under every photo
-- Virtual hug interaction
+## Design and features
+- Mobile layout: one large photo card per row, full photo visible without cropping.
+- Desktop layout: two-column staggered scrapbook gallery.
+- Images keep their natural aspect ratio (`height: auto` and `object-fit: contain`).
+- Tap any photo to view it in a full-screen lightbox.
+- Each photo has its own personal Hinglish message.
+- Soft pastel styling and a virtual hug interaction.
+- All 9 photos are bundled locally in `assets/`.
 
-Run locally by opening `index.html`.
+## Run locally
+Open `index.html` in your browser. Internet is needed only for Google Fonts; all photos are local.
 
-## Publish on GitHub Pages
-Create a public repository named `sorry-message`, then run in VS Code terminal:
+## Publish from VS Code to GitHub Pages
+1. Extract this ZIP and open the `mishtiiii-photo-journal` folder in VS Code.
+2. Create a public repository on https://github.com/new (for example `sorry-message`).
+3. In VS Code Terminal, run:
 
 ```bash
 git init
 git add .
-git commit -m "Create Mishtiiii dynamic sorry website"
+git commit -m "Create Mishtiiii photo journal"
 git branch -M main
 git remote add origin https://github.com/YOUR-USERNAME/sorry-message.git
 git push -u origin main
 ```
 
-Then GitHub repository → Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save.
+4. In GitHub, open the repository → Settings → Pages.
+5. Select **Deploy from a branch**, choose `main` and `/(root)`, then Save.
+6. Your live URL will be `https://YOUR-USERNAME.github.io/sorry-message/`.
 
-Live URL: `https://YOUR-USERNAME.github.io/sorry-message/`
+## Update later
+```bash
+git add .
+git commit -m "Update photo journal"
+git push
+```
 
-To update: `git add . && git commit -m "Update website" && git push`
+Keep the `assets` folder in the project when uploading. To add a photo, add its file under `assets/` and copy one `<article class="memory-card">` block in `index.html`, updating its image path and message.
