@@ -1,37 +1,33 @@
-# Cute Sorry Website
+# I'm Sorry Mishtiiii ❤️
 
-Mobile-friendly static website using HTML, CSS and JavaScript. No npm install or build step required.
+Mobile-first apology website with a dynamic photo carousel and all nine uploaded photos.
 
-## Run locally
-Open `index.html` in your browser. Photos load from Unsplash and therefore need an internet connection.
+Features:
+- Automatic slideshow (4.2 seconds per photo)
+- Swipe left/right on mobile
+- Previous/next arrows and navigation dots
+- View all photos in a responsive grid
+- Tap a photo for full-screen lightbox
+- Keyboard navigation in lightbox
+- Personal Hinglish messages under every photo
+- Virtual hug interaction
 
-## Deploy to GitHub Pages
+Run locally by opening `index.html`.
 
-1. Create a **public** GitHub repository named `sorry-message`.
-2. Open a terminal in this project folder and run (replace `YOUR-USERNAME`):
+## Publish on GitHub Pages
+Create a public repository named `sorry-message`, then run in VS Code terminal:
 
 ```bash
 git init
 git add .
-git commit -m "Add cute sorry website"
+git commit -m "Create Mishtiiii dynamic sorry website"
 git branch -M main
 git remote add origin https://github.com/YOUR-USERNAME/sorry-message.git
 git push -u origin main
 ```
 
-3. In GitHub, open the repository → **Settings** → **Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main`, folder `/(root)`, then click **Save**.
-6. After publishing, the website URL will be:
+Then GitHub repository → Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save.
 
-`https://YOUR-USERNAME.github.io/sorry-message/`
+Live URL: `https://YOUR-USERNAME.github.io/sorry-message/`
 
-## Update later
-
-```bash
-git add .
-git commit -m "Update sorry page"
-git push
-```
-
-Edit the apology text in `index.html`. Your nine uploaded photos are stored in `assets/` and are included in the website. To change a photo, replace the matching image file while keeping its filename.
+To update: `git add . && git commit -m "Update website" && git push`

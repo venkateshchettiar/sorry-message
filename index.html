@@ -21,7 +21,7 @@
       <h1>I'm Sorry<br><span>Mishtiiii</span> ❤️</h1>
       <p class="subtitle">A little sorry, a lot of memories, and a hug whenever you are ready. ❤️</p>
 
-      <div class="photo-grid">
+      <div class="photo-grid" id="photoGrid">
         <figure class="photo"><img src="assets/photo-1.jpg" alt="A happy memory together" /><figcaption>One of my favourite smiles ❤️</figcaption></figure>
         <figure class="photo"><img src="assets/photo-2.jpg" alt="A selfie together" /><figcaption>Little moments, big memories 💗</figcaption></figure>
         <figure class="photo"><img src="assets/photo-3.jpg" alt="A smiling photo together" /><figcaption>Always worth a smile 🌸</figcaption></figure>
@@ -31,6 +31,22 @@
         <figure class="photo"><img src="assets/photo-7.jpg" alt="A warm happy memory together" /><figcaption>A memory I’ll always keep ❤️</figcaption></figure>
         <figure class="photo"><img src="assets/photo-8.jpg" alt="A smiling selfie together" /><figcaption>That smile! 🥹</figcaption></figure>
         <figure class="photo"><img src="assets/photo-9.jpg" alt="A happy travel selfie together" /><figcaption>More little adventures, someday ✨</figcaption></figure>
+      </div>
+      <div class="gallery-bar">
+        <button id="previous" aria-label="Previous photo">‹</button>
+        <div id="galleryDots" class="gallery-dots"></div>
+        <button id="next" aria-label="Next photo">›</button>
+      </div>
+      <div class="gallery-actions">
+        <button id="autoplay">Ⅱ Pause slideshow</button>
+        <button id="showAll">View all photos ▦</button>
+      </div>
+      <div id="lightbox" class="lightbox" hidden>
+        <button id="closeLightbox" class="close-lightbox" aria-label="Close">×</button>
+        <button id="lightPrev" aria-label="Previous">‹</button>
+        <img id="lightImage" alt="">
+        <button id="lightNext" aria-label="Next">›</button>
+        <p id="lightCaption"></p>
       </div>
 
       <article class="letter">
