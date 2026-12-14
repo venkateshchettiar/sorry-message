@@ -34,4 +34,4 @@ git commit -m "Update sorry page"
 git push
 ```
 
-Edit the apology text in `index.html`. Your four uploaded photos are stored in `assets/` and are included in the website. To change a photo, replace the matching image file while keeping its filename.
+Edit the apology text in `index.html`. Your nine uploaded photos are stored in `assets/` and are included in the website. To change a photo, replace the matching image file while keeping its filename.
